@@ -70,5 +70,16 @@ Here are some screenshots of the app in action:
 ### Installing Ollama Models
 ```bash
 ollama pull llama3.2
+```
 
+### Running the Application
+Make sure Ollama is running:
+```bash
+ollama serve
+```
+
+In a new terminal, start the Streamlit app:
+```bash
+streamlit run covid19_QnAbot.py
+```
 
