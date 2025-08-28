@@ -1,12 +1,14 @@
-# 💬 AskCOVID-19 
+# 💬 AskCOVID-19 Chatbot
 
 ## Overview
-**AskCOVID-19** is a Streamlit-based chatbot that answers questions related to COVID-19 data in Malaysia. It uses PDF documents as a knowledge source, extracts tables and text, and leverages embeddings with a language model for context-aware responses. Users can ask questions or click suggested queries to receive answers along with supporting document snippets.
+**AskCOVID-19** is a Streamlit-based chatbot that answers questions related to COVID-19 data in Malaysia.  
+It uses PDF documents as a knowledge source, extracts tables and text, and leverages embeddings with a language model for context-aware responses.  
+Users can ask questions or click suggested queries to receive answers along with supporting document snippets.
 
 ---
 
 ## Test Questions
-Here are some example questions used to test the Q&A bot:
+Example questions used to test the Q&A bot:
 
 - What was the total number of confirmed COVID-19 cases as of 27 November 2022?  
 - What was the positivity rate in FT Putrajaya over the last 14 days?  
@@ -55,6 +57,18 @@ Here are some screenshots of the app in action:
      - "How many COVID-19 deaths were reported in the past two weeks?"  
      - "What is the current COVID-19 ICU utilization rate?"
 
-
 ---
-  
+
+## Installation & Setup
+
+### Prerequisites
+- Python 3.8 or higher
+- [Ollama](https://ollama.com/) installed on your machine
+- Required Ollama models:
+  - `llama3.2` (for generating responses)
+
+### Installing Ollama Models
+```bash
+ollama pull llama3.2
+
+
