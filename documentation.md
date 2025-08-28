@@ -1,4 +1,4 @@
-# 💬 AskCOVID-19 – App Documentation
+# 💬 AskCOVID-19 
 
 ## Overview
 **AskCOVID-19** is a Streamlit-based chatbot that answers questions related to COVID-19 data in Malaysia. It uses PDF documents as a knowledge source, extracts tables and text, and leverages embeddings with a language model for context-aware responses. Users can ask questions or click suggested queries to receive answers along with supporting document snippets.
