@@ -55,14 +55,6 @@ Here are some screenshots of the app in action:
      - "How many COVID-19 deaths were reported in the past two weeks?"  
      - "What is the current COVID-19 ICU utilization rate?"
 
-## Test Questions
-Here are some example questions used to test the Q&A bot:
-
-- What was the total number of confirmed COVID-19 cases as of 27 November 2022?  
-- What was the positivity rate in FT Putrajaya over the last 14 days?  
-- How many COVID-19 deaths were reported in the past two weeks?  
-- What was the cumulative positivity rate for COVID-19 testing since 1 January 2022?  
-- Which two states had the highest 14-day positivity rates, and what were the rates?
 
 ---
   
