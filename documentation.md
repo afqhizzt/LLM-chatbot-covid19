@@ -72,6 +72,11 @@ Here are some screenshots of the app in action:
 ollama pull llama3.2
 ```
 
+### Install Required Packages
+```bash
+pip install -r requirements.txt
+```
+
 ### Running the Application
 Make sure Ollama is running:
 ```bash
